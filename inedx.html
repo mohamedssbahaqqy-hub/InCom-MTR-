@@ -1,0 +1,1315 @@
+<!DOCTYPE html><html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>InCom Operaciones</title><style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f3f5f8;
+    color:#222;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+    margin:auto;
+    padding:18px;
+}
+
+.screen{
+    display:none;
+}
+
+.screen.active{
+    display:block;
+}
+
+.card{
+    background:#fff;
+    border-radius:16px;
+    padding:20px;
+    margin-bottom:15px;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+    width:170px;
+    height:170px;
+    object-fit:contain;
+    display:block;
+    margin:25px auto 15px;
+}
+
+.title{
+    text-align:center;
+    color:#064b9b;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.subtitle{
+    text-align:center;
+    color:#777;
+    margin:8px 0 30px;
+}
+
+.created{
+    text-align:center;
+    color:#777;
+    font-size:13px;
+    margin-top:20px;
+}
+
+h2{
+    color:#064b9b;
+    margin-top:0;
+}
+
+h3{
+    margin-bottom:8px;
+}
+
+button{
+    width:100%;
+    border:0;
+    border-radius:10px;
+    padding:15px;
+    margin:7px 0;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    background:#064b9b;
+    color:white;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+button.secondary{
+    background:#777;
+}
+
+button.green{
+    background:#16853d;
+}
+
+button.whatsapp{
+    background:#25D366;
+}
+
+button.orange{
+    background:#e68a00;
+}
+
+button.project{
+    background:white;
+    color:#064b9b;
+    border:2px solid #064b9b;
+}
+
+button.project:hover{
+    background:#064b9b;
+    color:white;
+}
+
+.info{
+    background:#f5f7fa;
+    padding:13px;
+    border-radius:9px;
+    margin-bottom:15px;
+    line-height:1.8;
+}
+
+.material{
+    background:#f8fafc;
+    border-left:5px solid #064b9b;
+    padding:16px;
+    margin:12px 0;
+    border-radius:9px;
+}
+
+.material-name{
+    font-weight:bold;
+    color:#064b9b;
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.code{
+    font-weight:bold;
+    color:#222;
+}
+
+.quantity{
+    font-size:18px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.roll-box{
+    background:#eaf5ec;
+    padding:12px;
+    border-radius:8px;
+    margin-top:10px;
+    line-height:1.7;
+}
+
+.roll-number{
+    font-size:19px;
+    font-weight:bold;
+    color:#16853d;
+}
+
+.total-box{
+    background:#eaf4ff;
+    border-radius:10px;
+    padding:15px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.invoice{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+}
+
+.invoice-header{
+    text-align:center;
+    border-bottom:2px solid #064b9b;
+    padding-bottom:15px;
+    margin-bottom:15px;
+}
+
+.invoice table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+    font-size:12px;
+}
+
+.invoice th,
+.invoice td{
+    border:1px solid #ddd;
+    padding:8px;
+    vertical-align:top;
+}
+
+.invoice th{
+    background:#064b9b;
+    color:white;
+}
+
+.small{
+    color:#777;
+    font-size:13px;
+}
+
+@media print{
+
+    body{
+        background:white;
+    }
+
+    body *{
+        visibility:hidden;
+    }
+
+    #invoice,
+    #invoice *{
+        visibility:visible;
+    }
+
+    #invoice{
+        position:absolute;
+        left:0;
+        top:0;
+        width:100%;
+    }
+
+}
+
+</style></head><body><div class="container"><!-- ================================================= --><!-- ACCUEIL --><!-- ================================================= --><div id="home" class="screen active"><div class="card">
+
+    <img
+        class="logo"
+        src="https://via.placeholder.com/170"
+        alt="InCom"
+    >
+
+    <div class="title">
+        InCom Operaciones
+    </div>
+
+    <div class="subtitle">
+        Producción y Logística
+    </div>
+
+    <button onclick="goTo('responsable')">
+        Iniciar
+    </button>
+
+    <div class="created">
+        Created by MedBahaQQy & Oualid Elyoussfy
+    </div>
+
+</div>
+
+</div><!-- ================================================= --><!-- RESPONSABLE --><!-- ================================================= --><div id="responsable" class="screen"><div class="card">
+
+    <h2>Responsable</h2>
+
+    <h3>Team Leader — Puesto 450</h3>
+
+    <select id="teamLeader">
+
+        <option value="">
+            Seleccionar Team Leader
+        </option>
+
+        <option>Kaoutar benzaizoun</option>
+        <option>Youssra benayd</option>
+        <option>Mostapha haddani</option>
+
+    </select>
+
+
+    <h3>Coordinador — Puesto 402</h3>
+
+    <select id="coordinator">
+
+        <option value="">
+            Seleccionar Coordinador
+        </option>
+
+        <option>Oualid elyoussfy</option>
+        <option>Yassin razma</option>
+        <option>Aissa elhart</option>
+
+    </select>
+
+
+    <button onclick="continueResponsable()">
+        Continuar
+    </button>
+
+    <button
+        class="secondary"
+        onclick="goTo('home')">
+        Atrás
+    </button>
+
+</div>
+
+</div><!-- ================================================= --><!-- POSTE --><!-- ================================================= --><div id="poste" class="screen"><div class="card">
+
+    <h2>Seleccionar puesto</h2>
+
+    <button onclick="selectPost('450')">
+        Puesto 450
+    </button>
+
+    <button onclick="selectPost('402')">
+        Puesto 402
+    </button>
+
+    <button
+        class="secondary"
+        onclick="goTo('responsable')">
+        Atrás
+    </button>
+
+</div>
+
+</div><!-- ================================================= --><!-- PROYECTO --><!-- ================================================= --><div id="proyecto" class="screen"><div class="card">
+
+    <h2>Seleccionar proyecto</h2>
+
+    <div id="projectList"></div>
+
+    <button
+        class="secondary"
+        onclick="goTo('poste')">
+        Atrás
+    </button>
+
+</div>
+
+</div><!-- ================================================= --><!-- MATERIALES --><!-- ================================================= --><div id="materiales" class="screen"><div class="card">
+
+    <h2>Materiales necesarios</h2>
+
+    <div class="info">
+
+        <strong>Puesto:</strong>
+        <span id="showPost"></span>
+
+        <br>
+
+        <strong>Cliente:</strong>
+        <span id="showClient"></span>
+
+        <br>
+
+        <strong>Proyecto:</strong>
+        <span id="showProject"></span>
+
+    </div>
+
+    <div id="materialList"></div>
+
+    <div class="total-box">
+
+        Número de materiales:
+        <span id="materialCount">0</span>
+
+    </div>
+
+    <button
+        class="green"
+        onclick="generateInvoice()">
+
+        Generar factura
+
+    </button>
+
+    <button
+        class="secondary"
+        onclick="goTo('proyecto')">
+
+        Atrás
+
+    </button>
+
+</div>
+
+</div><!-- ================================================= --><!-- FACTURA --><!-- ================================================= --><div id="facturaScreen" class="screen"><div id="invoice" class="invoice">
+
+    <div class="invoice-header">
+
+        <h2>
+            InCom Operaciones
+        </h2>
+
+        <div>
+            Solicitud de Materiales
+        </div>
+
+    </div>
+
+    <div id="invoiceContent"></div>
+
+</div>
+
+
+<button
+    class="orange"
+    onclick="window.print()">
+
+    🖨 Imprimir / Guardar PDF
+
+</button>
+
+
+<button
+    class="whatsapp"
+    onclick="shareWhatsApp()">
+
+    📱 Compartir por WhatsApp
+
+</button>
+
+
+<button
+    class="secondary"
+    onclick="goTo('materiales')">
+
+    Atrás
+
+</button>
+
+</div></div><script>
+
+/* =================================================
+   VARIABLES
+================================================= */
+
+let selectedPost = "";
+let selectedClient = "";
+let selectedProject = "";
+
+let teamLeader = "";
+let coordinator = "";
+
+
+/* =================================================
+   NAVIGATION
+================================================= */
+
+function goTo(screen){
+
+    document
+        .querySelectorAll(".screen")
+        .forEach(function(element){
+
+            element.classList.remove("active");
+
+        });
+
+    document
+        .getElementById(screen)
+        .classList.add("active");
+
+    window.scrollTo(0,0);
+}
+
+
+/* =================================================
+   RESPONSABLE
+================================================= */
+
+function continueResponsable(){
+
+    teamLeader =
+        document.getElementById("teamLeader").value;
+
+    coordinator =
+        document.getElementById("coordinator").value;
+
+
+    if(
+        teamLeader === "" &&
+        coordinator === ""
+    ){
+
+        alert(
+            "Selecciona un responsable antes de continuar."
+        );
+
+        return;
+
+    }
+
+    goTo("poste");
+}
+
+
+/* =================================================
+   POSTE
+================================================= */
+
+function selectPost(post){
+
+    selectedPost = post;
+
+    showProjects();
+}
+
+
+/* =================================================
+   PROJECTS
+   CLIENT IS NOW AUTOMATIC
+================================================= */
+
+function showProjects(){
+
+    const list =
+        document.getElementById("projectList");
+
+    list.innerHTML = "";
+
+
+    let projects = [];
+
+
+    /*
+       VESTAS PROJECTS
+    */
+
+    const vestasProjects = [
+
+        {
+            name:"V163 Damiel",
+            client:"Vestas"
+        },
+
+        {
+            name:"V163 WS",
+            client:"Vestas"
+        },
+
+        {
+            name:"V136",
+            client:"Vestas"
+        },
+
+        {
+            name:"V110",
+            client:"Vestas"
+        },
+
+        {
+            name:"V236",
+            client:"Vestas"
+        }
+
+    ];
+
+
+    /*
+       SIEMENS PROJECTS
+    */
+
+    const siemensProjects = [
+
+        {
+            name:"G145",
+            client:"Siemens"
+        },
+
+        {
+            name:"G170",
+            client:"Siemens"
+        }
+
+    ];
+
+
+    projects =
+        vestasProjects.concat(
+            siemensProjects
+        );
+
+
+    projects.forEach(function(project){
+
+        const button =
+            document.createElement("button");
+
+        button.className = "project";
+
+        button.textContent =
+            project.name;
+
+        button.onclick = function(){
+
+            selectProject(
+                project.name,
+                project.client
+            );
+
+        };
+
+        list.appendChild(button);
+
+    });
+
+
+    goTo("proyecto");
+}
+
+
+/* =================================================
+   PROJECT
+================================================= */
+
+function selectProject(project, client){
+
+    selectedProject = project;
+
+    selectedClient = client;
+
+    showMaterials();
+
+}
+
+
+/* =================================================
+   MATERIAL DATABASE
+================================================= */
+
+const materialDatabase = {
+
+
+    "450|Vestas|V163 WS": [
+
+        {
+            name:
+            "PEEL PLY 1500MM SST PINK R92PA66",
+
+            code:
+            "GLSIN10407",
+
+            quantity:
+            1804.4535,
+
+            unit:
+            "M2",
+
+            width:
+            1500,
+
+            rollLength:
+            100,
+
+            rollUnit:
+            "M"
+        },
+
+
+        {
+            name:
+            "PEEL PLY 500MM SST PINK R92PA66",
+
+            code:
+            "GLSIN10423",
+
+            quantity:
+            281.2117,
+
+            unit:
+            "M2",
+
+            width:
+            500,
+
+            rollLength:
+            100,
+
+            rollUnit:
+            "M"
+        },
+
+
+        {
+            name:
+            "PEEL PLY 200MM SST PINK R92PA66",
+
+            code:
+            "GLSIN10424",
+
+            quantity:
+            22.4948,
+
+            unit:
+            "M2",
+
+            width:
+            200,
+
+            rollLength:
+            100,
+
+            rollUnit:
+            "M"
+        },
+
+
+        {
+            name:
+            "PEEL PLY 300MM SST PINK R92PA66",
+
+            code:
+            "GLSIN10471",
+
+            quantity:
+            245.2800,
+
+            unit:
+            "M2",
+
+            width:
+            300,
+
+            rollLength:
+            100,
+
+            rollUnit:
+            "M"
+        },
+
+
+        {
+            name:
+            "PEEL PLY 1000MM SST PINK R92PA66",
+
+            code:
+            "GLSIN11068",
+
+            quantity:
+            154.8000,
+
+            unit:
+            "M2",
+
+            width:
+            1000,
+
+            rollLength:
+            100,
+
+            rollUnit:
+            "M"
+        },
+
+
+        {
+            name:
+            "MALLA INFUSION VERDE CLARA 1,37M X 175MTS",
+
+            code:
+            "INFIN10290",
+
+            quantity:
+            453.5600,
+
+            unit:
+            "M2",
+
+            width:
+            1.37,
+
+            rollLength:
+            175,
+
+            rollUnit:
+            "M"
+        }
+
+    ]
+
+};
+
+
+/* =================================================
+   CALCULATE ROLLS
+================================================= */
+
+function calculateRolls(material){
+
+    let rollArea = 0;
+
+
+    if(material.name.includes("PEEL PLY")){
+
+        let widthMeters =
+            material.width / 1000;
+
+        rollArea =
+            widthMeters *
+            material.rollLength;
+
+    }
+
+
+    else if(
+        material.name.includes("MALLA INFUSION")
+    ){
+
+        rollArea =
+            material.width *
+            material.rollLength;
+
+    }
+
+
+    if(rollArea <= 0){
+
+        return {
+
+            rollArea:0,
+
+            rolls:0,
+
+            totalRollQuantity:0
+
+        };
+
+    }
+
+
+    let rolls =
+        Math.ceil(
+            material.quantity / rollArea
+        );
+
+
+    /*
+       QUANTITE TOTALE FOURNIE
+       PAR LES ROULEAUX
+    */
+
+    let totalRollQuantity =
+        rolls * rollArea;
+
+
+    return {
+
+        rollArea:rollArea,
+
+        rolls:rolls,
+
+        totalRollQuantity:
+            totalRollQuantity
+
+    };
+
+}
+
+
+/* =================================================
+   SHOW MATERIALS
+================================================= */
+
+function showMaterials(){
+
+    document.getElementById("showPost")
+        .textContent = selectedPost;
+
+    document.getElementById("showClient")
+        .textContent = selectedClient;
+
+    document.getElementById("showProject")
+        .textContent = selectedProject;
+
+
+    const key =
+        selectedPost +
+        "|" +
+        selectedClient +
+        "|" +
+        selectedProject;
+
+
+    const materials =
+        materialDatabase[key];
+
+
+    const list =
+        document.getElementById("materialList");
+
+
+    list.innerHTML = "";
+
+
+    if(!materials){
+
+        list.innerHTML = `
+
+            <div class="material">
+
+                <div class="material-name">
+                    Datos no disponibles
+                </div>
+
+                <p class="small">
+
+                    Los datos de materiales para
+                    este proyecto todavía no han
+                    sido introducidos.
+
+                </p>
+
+            </div>
+
+        `;
+
+
+        document.getElementById("materialCount")
+            .textContent = "0";
+
+
+        goTo("materiales");
+
+        return;
+
+    }
+
+
+    materials.forEach(function(material){
+
+        const roll =
+            calculateRolls(material);
+
+
+        const div =
+            document.createElement("div");
+
+
+        div.className = "material";
+
+
+        let widthText = "";
+
+
+        if(material.name.includes("MALLA INFUSION")){
+
+            widthText =
+                material.width + " M";
+
+        }else{
+
+            widthText =
+                material.width + " MM";
+
+        }
+
+
+        div.innerHTML = `
+
+            <div class="material-name">
+
+                ${material.name}
+
+            </div>
+
+
+            <div>
+
+                <strong>Code / Reference:</strong>
+
+                <span class="code">
+
+                    ${material.code}
+
+                </span>
+
+            </div>
+
+
+            <div class="quantity">
+
+                Besoin:
+                ${formatNumber(material.quantity)}
+                ${material.unit}
+
+            </div>
+
+
+            <div>
+
+                <strong>Largeur:</strong>
+                ${widthText}
+
+            </div>
+
+
+            <div>
+
+                <strong>Longueur du rouleau:</strong>
+                ${material.rollLength}
+                ${material.rollUnit}
+
+            </div>
+
+
+            <div class="roll-box">
+
+                <strong>
+                    Superficie de 1 rollo:
+                </strong>
+
+                ${formatNumber(roll.rollArea)}
+                M2
+
+                <br>
+
+                <span class="roll-number">
+
+                    Rollos necesarios:
+                    ${roll.rolls}
+
+                </span>
+
+                <br>
+
+                <strong>
+
+                    Quantité des rouleaux:
+                    ${formatNumber(roll.totalRollQuantity)}
+                    M2
+
+                </strong>
+
+            </div>
+
+        `;
+
+
+        list.appendChild(div);
+
+    });
+
+
+    document.getElementById("materialCount")
+        .textContent = materials.length;
+
+
+    goTo("materiales");
+}
+
+
+/* =================================================
+   FORMAT NUMBER
+================================================= */
+
+function formatNumber(number){
+
+    return Number(number)
+        .toFixed(4)
+        .replace(".",",");
+}
+
+
+/* =================================================
+   GENERATE INVOICE
+================================================= */
+
+function generateInvoice(){
+
+    const key =
+        selectedPost +
+        "|" +
+        selectedClient +
+        "|" +
+        selectedProject;
+
+
+    const materials =
+        materialDatabase[key];
+
+
+    let html = `
+
+        <p>
+            <strong>Fecha:</strong>
+            ${new Date().toLocaleDateString("es-ES")}
+        </p>
+
+        <p>
+            <strong>Team Leader:</strong>
+            ${teamLeader || "-"}
+        </p>
+
+        <p>
+            <strong>Coordinador:</strong>
+            ${coordinator || "-"}
+        </p>
+
+        <p>
+            <strong>Puesto:</strong>
+            ${selectedPost}
+        </p>
+
+        <p>
+            <strong>Cliente:</strong>
+            ${selectedClient}
+        </p>
+
+        <p>
+            <strong>Proyecto:</strong>
+            ${selectedProject}
+        </p>
+
+
+        <table>
+
+            <tr>
+
+                <th>
+                    Material
+                </th>
+
+                <th>
+                    Code
+                </th>
+
+                <th>
+                    Rollos
+                </th>
+
+                <th>
+                    Quantité des rouleaux
+                </th>
+
+                <th>
+                    Besoin
+                </th>
+
+            </tr>
+
+    `;
+
+
+    if(materials){
+
+        materials.forEach(function(material){
+
+            const roll =
+                calculateRolls(material);
+
+
+            html += `
+
+                <tr>
+
+                    <td>
+                        ${material.name}
+                    </td>
+
+                    <td>
+                        <strong>
+                            ${material.code}
+                        </strong>
+                    </td>
+
+                    <td>
+
+                        <strong>
+                            ${roll.rolls}
+                        </strong>
+
+                        rollos
+
+                        <br>
+
+                        <span class="small">
+
+                            1 rollo =
+                            ${formatNumber(roll.rollArea)}
+                            M2
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <strong>
+                            ${formatNumber(roll.totalRollQuantity)}
+                            M2
+                        </strong>
+
+                    </td>
+
+                    <td>
+
+                        ${formatNumber(material.quantity)}
+                        ${material.unit}
+
+                    </td>
+
+                </tr>
+
+            `;
+
+        });
+
+    }
+
+
+    html += `
+
+        </table>
+
+        <br>
+
+        <p class="small">
+
+            Created by MedBahaQQy & Oualid Elyoussfy
+
+        </p>
+
+    `;
+
+
+    document.getElementById("invoiceContent")
+        .innerHTML = html;
+
+
+    goTo("facturaScreen");
+}
+
+
+/* =================================================
+   WHATSAPP
+================================================= */
+
+function shareWhatsApp(){
+
+    const key =
+        selectedPost +
+        "|" +
+        selectedClient +
+        "|" +
+        selectedProject;
+
+
+    const materials =
+        materialDatabase[key];
+
+
+    let message =
+
+`InCom Operaciones
+
+SOLICITUD DE MATERIALES
+
+Puesto: ${selectedPost}
+Cliente: ${selectedClient}
+Proyecto: ${selectedProject}
+
+Team Leader: ${teamLeader || "-"}
+Coordinador: ${coordinator || "-"}
+
+MATERIALES:
+
+`;
+
+
+    if(materials){
+
+        materials.forEach(function(material){
+
+            const roll =
+                calculateRolls(material);
+
+
+            message +=
+
+`${material.name}
+Code: ${material.code}
+Rollos necesarios: ${roll.rolls}
+Cantidad des rouleaux: ${formatNumber(roll.totalRollQuantity)} M2
+Besoin: ${formatNumber(material.quantity)} ${material.unit}
+
+`;
+
+        });
+
+    }
+
+
+    message +=
+        "Created by MedBahaQQy & Oualid Elyoussfy";
+
+
+    const whatsappURL =
+        "https://wa.me/?text=" +
+        encodeURIComponent(message);
+
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+}
+
+</script></body>
+</html>
